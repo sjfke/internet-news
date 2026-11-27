@@ -1,3 +1,97 @@
+26.11.2026
+
+Microsoft hotpatches hotpatch that could crash Windows Server 2025
+Expiring IPv6 routes can bring affected systems down, though corrective update doesn't require a restart 
+https://www.theregister.com/os-platforms/2026/11/26/microsoft-hotpatches-hotpatch-that-could-crash-windows-server-2025/5312301
+
+Microsoft's NTLM security changes trip up third-party logins
+It's not our fault if you've implemented it wrong 
+https://www.theregister.com/security/2026/11/25/microsofts-ntlm-security-changes-trip-up-third-party-logins/5312085
+
+Microsoft fixes Office dialog that had nothing to say and wouldn't go away
+Update resolves work-blocking popup, but affected users may need an administrator command prompt to install it 
+https://www.theregister.com/software/2026/11/25/microsoft-fixes-office-dialog-that-had-nothing-to-say-and-wouldnt-go-away/5312057
+
+1Password said hackers broke into its internal systems, but customer passwords are safe
+https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/
+https://it.slashdot.org/story/26/11/25/1940253/1password-breach-leaked-customer-names-and-emails-but-passwords-are-safe
+https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317
+
+Nutanix CEO announces gradual departure, intent to complete set of storage links 
+Rajiv Ramaswami will stay in the chair until new hire lands, then stick around as advisor 
+https://www.theregister.com/virtualization/2026/11/25/nutanix-ceo-announces-gradual-departure-intent-to-complete-set-of-storage-links/5312010
+
+Microsoft refreshes Copilot app search for users without an AI subscription
+Meanwhile, Google's homepage demo leaves a familiar button out of the picture 
+https://www.theregister.com/personal-tech/2026/11/24/microsoft-refreshes-copilot-app-search-for-users-without-an-ai-subscription/5311895
+
+Microsoft brings serverless PostgreSQL into Fabric to bridge transactions and analytics
+HorizonDB preview follows rivals' moves, with analysts warning tighter integration could make an eventual exit harder 
+https://www.theregister.com/databases/2026/11/24/microsoft-brings-serverless-postgresql-into-fabric-to-bridge-transactions-and-analytics/5311841
+
+OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching
+https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html
+https://www.theregister.com/security/2026/11/24/cisco-and-openai-pitch-ebpf-kernel-plugins-as-the-way-to-tame-the-patchpocalypse/5311795
+
+Critical Cisco remote code execution bug under attack
+CISA, F6 sound the alarm after PoC exploit made public 
+https://www.theregister.com/security/2026/11/23/critical-cisco-remote-code-execution-bug-under-attack/5311722
+
+This could mess with Thanksgiving, says VMware as it drops third critical patch bundle in a week
+Four more critical vulns, including another unauthorized access flaw in vCenter 
+https://www.theregister.com/virtualization/2026/11/25/this-could-mess-with-thanksgiving-says-vmware-as-it-drops-third-critical-patch-bundle-in-a-week/5312017
+https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html
+
+13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps
+https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html
+
+Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products
+https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html
+
+WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live
+https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html
+
+Dell and HPE both say they’ve become ‘different companies’
+Still slinging hardware – now with added AI and attendant risks or opportunities 
+https://www.theregister.com/systems/2026/11/25/dell-and-hpe-both-say-theyve-become-different-companies/5312003
+
+North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware
+https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html
+
+U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion
+https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html
+
+Debian wakes up wearing Windows XP's actual skin
+Win4Wine runs the genuine Explorer shell atop Linux 
+https://www.theregister.com/os-platforms/2026/11/25/debian-wakes-up-wearing-windows-xps-actual-skin/5312111
+
+Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation
+https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html
+
+Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers
+https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html
+
+Rackspace pulls plug on Spot cloud service after security breach
+Customers face frantic scramble to migrate workloads and rotate compromised credentials 
+https://www.theregister.com/cyber-crime/2026/11/26/rackspace-pulls-plug-on-spot-cloud-service-after-security-breach/5312352
+
+HP sees premium-priced AI PCs as its meal ticket in a shrinking market
+PC shipments set to fall further thanks to the memory shortage, but high-margin models for AI at the edge keep profits up 
+https://www.theregister.com/personal-tech/2026/11/25/hp-sees-premium-priced-ai-pcs-as-its-meal-ticket-in-a-shrinking-market/5312174
+
+JetBrains finds agents may cheat with open source
+AI coding agents caught peeking at GitHub answers, stumble when JetBrains hides the crib sheet 
+https://www.theregister.com/devops/2026/11/25/jetbrains-finds-agents-may-cheat-with-open-source/5311999
+
+Anthropic, OpenAI Employees Fear Models Are Too Unsafe to Ever Release 
+https://slashdot.org/story/26/11/25/0814233/anthropic-openai-employees-fear-models-are-too-unsafe-to-ever-release
+
+Stale links on UK public sector websites direct visitors to gambling dens
+Consultancy finds 93 routes to casino promotions across 26 orgs, with defunct enterprise partnership domains repurposed 
+https://www.theregister.com/public-sector/2026/11/26/stale-links-on-uk-public-sector-websites-direct-visitors-to-gambling-dens/5312049
+
+--------------------------------------------
+
 23.11.2026
 
 Python Devs Document 'De-fanging Dangerous Triggers In GitHub Actions' 
